@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Ulang Tahun, Rany 🤎</title>
+  <meta name="description" content="Ucapan ulang tahun hangat untuk Azizah Saharany Efendi dari enam orang teman." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #FDF8F3;
+      --cream-dark: #F5ECE3;
+      --beige: #EBDCC8;
+      --brown-soft: #C4A77D;
+      --brown-warm: #8B5E3C;
+      --brown-deep: #5C3A22;
+      --brown-chocolate: #3E2616;
+      --text: #5C3A22;
+      --text-muted: #8B6B52;
+      --card: #FFFBF7;
+      --border: #E0D2C2;
+      --shadow: rgba(139, 94, 60, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app {
+      position: relative;
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 32px 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        max-width: 640px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .container {
+        max-width: 800px;
+      }
+    }
+
+    /* Background decorations */
+    .bg-decor {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(40px);
+      opacity: 0.35;
+    }
+
+    .blob-1 {
+      width: 160px;
+      height: 160px;
+      background: var(--brown-soft);
+      left: -40px;
+      top: 80px;
+    }
+
+    .blob-2 {
+      width: 130px;
+      height: 130px;
+      background: var(--brown-warm);
+      right: -30px;
+      top: 240px;
+      opacity: 0.25;
+    }
+
+    .blob-3 {
+      width: 190px;
+      height: 190px;
+      background: var(--brown-soft);
+      left: 30%;
+      bottom: 120px;
+      opacity: 0.28;
+    }
+
+    /* Views */
+    .view {
+      display: none;
+      animation: fadeIn 0.35s ease-out both;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    /* Opening */
+    .opening {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .cat-float {
+      font-size: 56px;
+      margin-bottom: 20px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--brown-deep);
+      margin: 0 0 8px;
+      line-height: 1.25;
+    }
+
+    @media (min-width: 640px) {
+      h1 {
+        font-size: 36px;
+      }
+    }
+
+    .subtitle {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    @media (min-width: 640px) {
+      .subtitle {
+        font-size: 18px;
+      }
+    }
+
+    .paw-pair {
+      display: flex;
+      gap: 10px;
+      font-size: 22px;
+      color: var(--brown-warm);
+      opacity: 0.7;
+      margin-top: 12px;
+    }
+
+    .paw-pair span {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .paw-pair span:nth-child(2) {
+      animation-delay: 1.5s;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 32px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    .btn-primary {
+      background: var(--brown-warm);
+      color: #fff;
+      box-shadow: 0 8px 24px var(--shadow);
+    }
+
+    .btn-primary:hover {
+      background: var(--brown-deep);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--brown-warm);
+      border: 2px solid var(--brown-warm);
+      padding: 11px 26px;
+    }
+
+    .btn-outline:hover {
+      background: var(--brown-warm);
+      color: #fff;
+    }
+
+    .btn-wrap {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Cards grid */
+    .cards-header {
+      text-align: center;
+      margin-bottom: 22px;
+      animation: fadeInUp 0.5s ease-out both;
+    }
+
+    .cards-header h2 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--brown-deep);
+      margin: 0 0 4px;
+    }
+
+    .cards-header p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+    }
+
+    .card-btn {
+      position: relative;
+      display: flex;
+      min-height: 132px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+      cursor: pointer;
+      box-shadow: 0 2px 8px var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+      animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .card-btn:nth-child(1) { animation-delay: 0s; }
+    .card-btn:nth-child(2) { animation-delay: 0.06s; }
+    .card-btn:nth-child(3) { animation-delay: 0.12s; }
+    .card-btn:nth-child(4) { animation-delay: 0.18s; }
+    .card-btn:nth-child(5) { animation-delay: 0.24s; }
+    .card-btn:nth-child(6) { animation-delay: 0.3s; }
+
+    .card-btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px var(--shadow);
+    }
+
+    .card-btn:active {
+      transform: scale(0.96);
+    }
+
+    .card-btn.viewed {
+      box-shadow: 0 0 0 2px rgba(139, 94, 60, 0.35), 0 2px 8px var(--shadow);
+    }
+
+    .card-icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+      transition: transform 0.2s ease;
+    }
+
+    .card-btn:hover .card-icon {
+      transform: scale(1.1);
+    }
+
+    .card-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .card-check {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      font-size: 13px;
+      color: var(--brown-warm);
+      font-weight: 700;
+    }
+
+    .cards-footer {
+      text-align: center;
+      margin-top: 28px;
+      animation: fadeInUp 0.5s ease-out 0.4s both;
+    }
+
+    .all-viewed-msg {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brown-warm);
+      margin-bottom: 10px;
+    }
+
+    /* Detail */
+    .detail-wrap {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 0;
+    }
+
+    .detail-card {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 24px;
+      box-shadow: 0 12px 40px var(--shadow);
+      animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+
+    @media (min-width: 640px) {
+      .detail-card {
+        padding: 32px;
+      }
+    }
+
+    .detail-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .detail-icon {
+      font-size: 36px;
+    }
+
+    .detail-sender {
+      background: rgba(139, 94, 60, 0.1);
+      color: var(--brown-warm);
+      font-size: 14px;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+
+    .detail-message {
+      background: rgba(253, 248, 243, 0.8);
+      border-radius: 18px;
+      padding: 18px;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--text);
+      white-space: pre-wrap;
+      min-height: 160px;
+    }
+
+    @media (min-width: 640px) {
+      .detail-message {
+        font-size: 17px;
+        padding: 22px;
+      }
+    }
+
+    .detail-back {
+      text-align: center;
+      margin-top: 22px;
+    }
+
+    /* Closing */
+    .closing {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .dancing-cat {
+      font-size: 56px;
+      margin-bottom: 20px;
+      animation: catDance 1.2s ease-in-out infinite;
+      transform-origin: bottom center;
+    }
+
+    .closing h2 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--brown-deep);
+      margin: 0 0 12px;
+      line-height: 1.3;
+    }
+
+    @media (min-width: 640px) {
+      .closing h2 {
+        font-size: 32px;
+      }
+    }
+
+    .closing p {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-muted);
+      max-width: 360px;
+      margin: 0 auto 8px;
+    }
+
+    @media (min-width: 640px) {
+      .closing p {
+        font-size: 18px;
+        max-width: 460px;
+      }
+    }
+
+    .closing-signature {
+      margin-top: 20px;
+    }
+
+    .closing-signature .from {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--brown-deep);
+      margin: 0;
+    }
+
+    .closing-signature .group {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--brown-warm);
+      margin: 2px 0 0;
+    }
+
+    .closing-icons {
+      display: flex;
+      gap: 14px;
+      font-size: 26px;
+      margin-top: 18px;
+    }
+
+    .closing-icons span {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .closing-icons span:nth-child(2) {
+      animation-delay: 1.2s;
+    }
+
+    .closing-icons span:nth-child(3) {
+      animation-delay: 2.4s;
+    }
+
+    /* Confetti */
+    .confetti-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .confetti {
+      position: absolute;
+      top: -10px;
+      border-radius: 2px;
+      animation: confettiFall linear forwards;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes popIn {
+      from {
+        opacity: 0;
+        transform: scale(0.92);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes catDance {
+      0%, 100% { transform: rotate(-6deg) translateY(0); }
+      25% { transform: rotate(6deg) translateY(-6px); }
+      50% { transform: rotate(-4deg) translateY(0); }
+      75% { transform: rotate(4deg) translateY(-4px); }
+    }
+
+    @keyframes confettiFall {
+      0% {
+        opacity: 1;
+        transform: translateY(-10vh) rotate(0deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(110vh) rotate(720deg);
+      }
+    }
+
+
+    /* Flappy Rany game */
+    .game-wrap {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .game-wrap h2 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--brown-deep);
+      margin: 0 0 4px;
+    }
+
+    .game-hint {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .game-board {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 320 / 420;
+      margin-top: 18px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--cream-dark);
+      overflow: hidden;
+      cursor: pointer;
+      touch-action: none;
+      user-select: none;
+      box-shadow: 0 12px 40px var(--shadow);
+    }
+
+    .pipe {
+      position: absolute;
+      background: var(--brown-soft);
+      border: 1px solid var(--border);
+    }
+
+    .pipe.top { top: 0; border-radius: 0 0 12px 12px; }
+    .pipe.bottom { border-radius: 12px 12px 0 0; }
+
+    .ground {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 8.1%;
+      background: var(--beige);
+      border-top: 1px solid var(--border);
+    }
+
+    #bird {
+      position: absolute;
+      border-radius: 50%;
+      border: 2px solid var(--brown-warm);
+      object-fit: cover;
+      aspect-ratio: 1;
+      box-shadow: 0 3px 10px var(--shadow);
+    }
+
+    #gameScore {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--brown-warm);
+    }
+
+    .game-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(253, 248, 243, 0.72);
+      padding: 0 24px;
+    }
+
+    .game-overlay strong {
+      font-size: 18px;
+      color: var(--brown-deep);
+    }
+
+    .game-overlay span {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .game-best {
+      margin-top: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brown-warm);
+    }
+
+    /* Utility */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="bg-decor">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+      <!-- OPENING -->
+      <section id="opening" class="view active">
+        <div class="opening">
+          <div class="cat-float" aria-hidden="true">🐈</div>
+          <h1>Untuk Rany 🤎</h1>
+          <p class="subtitle">Enam orang punya sedikit sesuatu untuk kamu.</p>
+          <div class="btn-wrap">
+            <button class="btn btn-primary" onclick="goTo('game')">Mulai 🎈</button>
+            <div class="paw-pair" aria-hidden="true">
+              <span>🐾</span>
+              <span>🐾</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- GAME -->
+      <section id="game" class="view">
+        <div class="game-wrap">
+          <h2>Flappy Rany 🎮</h2>
+          <p class="game-hint">Ketuk layar (atau spasi) biar Rany terbang. Santai kok, gampang!</p>
+
+          <div class="game-board" id="gameBoard" role="button" tabindex="0" aria-label="Area permainan, ketuk untuk terbang">
+            <div class="ground"></div>
+            <img id="bird" src="data:image/jpeg;base64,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" alt="Rany si burung" />
+            <div id="gameScore">0</div>
+            <div class="game-overlay" id="gameOverlay">
+              <strong id="overlayTitle">Siap terbang? 🐣</strong>
+              <span id="overlaySub">Ketuk untuk mulai</span>
+            </div>
+          </div>
+
+          <p class="game-best">Skor terbaik: <span id="gameBest">0</span></p>
+
+          <div class="btn-wrap">
+            <button class="btn btn-primary" onclick="goTo('cards')">Lanjut ke ucapan 💌</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARDS -->
+      <section id="cards" class="view">
+        <div class="cards-header">
+          <h2>Pilih kartu ucapan</h2>
+          <p>Ketuk untuk membuka pesannya</p>
+        </div>
+
+        <div class="cards-grid" id="cardsGrid" role="list"></div>
+
+        <div class="cards-footer">
+          <p class="all-viewed-msg" id="allViewedMsg" hidden>Semua ucapan sudah dibuka! 🎉</p>
+          <button class="btn btn-outline" onclick="goTo('closing')">Lanjut ke penutup 💌</button>
+        </div>
+      </section>
+
+      <!-- DETAIL -->
+      <section id="detail" class="view">
+        <div class="detail-wrap">
+          <div class="detail-card">
+            <div class="detail-header">
+              <span class="detail-icon" id="detailIcon" aria-hidden="true"></span>
+              <span class="detail-sender" id="detailSender"></span>
+            </div>
+            <div class="detail-message" id="detailMessage"></div>
+            <div class="detail-back">
+              <button class="btn btn-primary" onclick="backToCards()">Kembali ke semua ucapan</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLOSING -->
+      <section id="closing" class="view">
+        <div class="closing">
+          <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+          <div class="dancing-cat" aria-hidden="true">🐈‍⬛</div>
+          <h2>Selamat ulang tahun, Rany 🤎</h2>
+          <p>Semoga umur yang baru membawa banyak hal baik, banyak bahagia, dan banyak cerita seru.</p>
+          <div class="closing-signature">
+            <p class="from">— dari kami berenam</p>
+            <p class="group">Cukup Tahu</p>
+          </div>
+          <div class="closing-icons" aria-hidden="true">
+            <span>💃</span>
+            <span>🕺</span>
+            <span>🐾</span>
+          </div>
+          <div class="btn-wrap">
+            <button class="btn btn-outline" onclick="goTo('opening')">Buka lagi 💝</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const cards = [
+      {
+        id: 1,
+        name: "Della",
+        icon: "🍫",
+        message: "RANYYYY happy birthday yaaa!\n\nPanjang umur, sehat badan, pikiran, hatiii, bahagia selalu rannnn! Urip iku selain ditangisi yo kudu dijogeti azekkk🤙🏻\n\nLafyuuu💗"
+      },
+      {
+        id: 2,
+        name: "Tika",
+        icon: "✨",
+        message: 'happyyyy birthdayy Azizah Saharany Efendiiii!!!! selamat bertambah usia yaaa, semoga hari"mu dipenuhi kebaikan dan keindahan, semoga segala harapan dan impianmu segera terwujud, tumbuh lebih baik yaaa rann semoga hal baik selaluuu berpihak kepadamu, teruslah melangkah dan berbahagialah!!!💗🫂'
+      },
+      {
+        id: 3,
+        name: "Arum",
+        icon: "🌷",
+        message: "HBD RANY UWUWWW\n\nSemoga selalu diparingi sehat bagas waras\nBerkah dan dilancarkan rejekinya\nalways happy rannn\nmwahhhhhhhh"
+      },
+      {
+        id: 4,
+        name: "Dimas",
+        icon: "🎤",
+        message: "Hai ranoyyooyoyoy selamat ulang tahun, sugeng ambal warsa, dirgahayu, hepibesde, wilujeng tepang tahun, soyo gaul soyo pinter soyo keras kejam kriukk. Semoga di usia baru ini kita bisa melihat dari konsonan langit bahwa hidup ini penuh dengan faktor internal dan eksternal yang membuat kita semakin dewasa secara asam sulfat dalam berpikir.\n\no iyo selamat menjalan life after breakbeat eh breakup anjayyyyy"
+      },
+      {
+        id: 5,
+        name: "Ferdhi",
+        icon: "🐒",
+        message: "hbd nyet…………..🐒"
+      },
+      {
+        id: 6,
+        name: "Adidtya",
+        icon: "🥁",
+        message: "habedee anake pak peri ependi, kerjo, mojopuro, wuryantoro, wonogiri"
+      }
+    ];
+
+    const viewedIds = new Set();
+    let currentView = "opening";
+
+    function renderCards() {
+      const grid = document.getElementById("cardsGrid");
+      grid.innerHTML = cards.map((card) => `
+        <button
+          class="card-btn ${viewedIds.has(card.id) ? "viewed" : ""}"
+          onclick="openCard(${card.id})"
+          aria-label="Buka ucapan dari ${card.name}"
+          role="listitem"
+        >
+          <span class="card-icon" aria-hidden="true">${card.icon}</span>
+          <span class="card-name">${card.name}</span>
+          ${viewedIds.has(card.id) ? '<span class="card-check" aria-hidden="true">✓</span>' : ""}
+        </button>
+      `).join("");
+    }
+
+    function goTo(view) {
+      const outgoing = document.getElementById(currentView);
+      outgoing.style.opacity = "0";
+
+      setTimeout(() => {
+        outgoing.classList.remove("active");
+        outgoing.style.opacity = "";
+
+        const incoming = document.getElementById(view);
+        incoming.classList.add("active");
+        currentView = view;
+
+        if (view === "cards") {
+          renderCards();
+          updateAllViewedMsg();
+        }
+
+        if (view === "game") {
+          stopGame();
+        } else if (typeof stopGame === "function" && gRaf) {
+          cancelAnimationFrame(gRaf);
+          gRaf = null;
+        }
+
+        if (view === "closing") {
+          startConfetti();
+        }
+      }, 220);
+    }
+
+    function openCard(id) {
+      const card = cards.find((c) => c.id === id);
+      if (!card) return;
+
+      viewedIds.add(id);
+      document.getElementById("detailIcon").textContent = card.icon;
+      document.getElementById("detailSender").textContent = `Dari ${card.name}`;
+      document.getElementById("detailMessage").textContent = card.message;
+      goTo("detail");
+    }
+
+    function backToCards() {
+      goTo("cards");
+    }
+
+    function updateAllViewedMsg() {
+      const msg = document.getElementById("allViewedMsg");
+      msg.hidden = viewedIds.size !== cards.length;
+    }
+
+    function startConfetti() {
+      const layer = document.getElementById("confettiLayer");
+      layer.innerHTML = "";
+
+      const colors = ["#8B5E3C", "#A67B5B", "#C4A77D", "#D4B996", "#E8DCC8", "#6B4423"];
+
+      for (let i = 0; i < 36; i++) {
+        const piece = document.createElement("span");
+        piece.className = "confetti";
+        piece.style.left = Math.random() * 100 + "%";
+        piece.style.width = 4 + Math.random() * 6 + "px";
+        piece.style.height = piece.style.width;
+        piece.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.animationDelay = Math.random() * 1.2 + "s";
+        piece.style.animationDuration = 2 + Math.random() * 1.5 + "s";
+        layer.appendChild(piece);
+      }
+    }
+
+
+    /* ---------- Flappy Rany ---------- */
+    const GW = 320, GH = 420, BIRD_X = 74, BIRD_SIZE = 36;
+    const GRAVITY = 0.26, FLAP = -5.1, PSPEED = 1.5, GAP = 170, PIPE_W = 52, SPAWN_GAP = 200, GROUND_H = 34;
+
+    let gBird = { y: GH / 2, v: 0 };
+    let gPipes = [];
+    let gScore = 0, gBest = 0, gState = "ready", gRaf = null;
+
+    const board = document.getElementById("gameBoard");
+    const birdEl = document.getElementById("bird");
+    const scoreEl = document.getElementById("gameScore");
+    const bestEl = document.getElementById("gameBest");
+    const overlay = document.getElementById("gameOverlay");
+    const overlayTitle = document.getElementById("overlayTitle");
+    const overlaySub = document.getElementById("overlaySub");
+
+    function pct(v, total) { return (v / total) * 100 + "%"; }
+
+    function makePipe(x) {
+      const minTop = 50;
+      const maxTop = GH - GROUND_H - GAP - 50;
+      return { x: x, top: minTop + Math.random() * (maxTop - minTop), passed: false, el: null };
+    }
+
+    function resetGame() {
+      gPipes.forEach(function (p) { if (p.el) p.el.remove(); });
+      gPipes = [makePipe(GW + 40), makePipe(GW + 40 + SPAWN_GAP)];
+      gBird = { y: GH / 2, v: 0 };
+      gScore = 0;
+      scoreEl.textContent = "0";
+    }
+
+    function drawGame() {
+      birdEl.style.left = pct(BIRD_X - BIRD_SIZE / 2, GW);
+      birdEl.style.top = pct(gBird.y - BIRD_SIZE / 2, GH);
+      birdEl.style.width = pct(BIRD_SIZE, GW);
+      birdEl.style.height = "auto";
+      birdEl.style.transform = "rotate(" + Math.max(-22, Math.min(55, gBird.v * 5)) + "deg)";
+
+      gPipes.forEach(function (p) {
+        if (!p.el) {
+          p.el = document.createElement("div");
+          p.el.innerHTML = '<div class="pipe top"></div><div class="pipe bottom"></div>';
+          board.appendChild(p.el);
+        }
+        const top = p.el.firstChild, bottom = p.el.lastChild;
+        top.style.left = bottom.style.left = pct(p.x, GW);
+        top.style.width = bottom.style.width = pct(PIPE_W, GW);
+        top.style.height = pct(p.top, GH);
+        bottom.style.top = pct(p.top + GAP, GH);
+        bottom.style.bottom = pct(GROUND_H, GH);
+      });
+    }
+
+    function gameStep() {
+      gBird.v += GRAVITY;
+      gBird.y += gBird.v;
+      let dead = false;
+
+      if (gBird.y + BIRD_SIZE / 2 >= GH - GROUND_H) { gBird.y = GH - GROUND_H - BIRD_SIZE / 2; dead = true; }
+      if (gBird.y - BIRD_SIZE / 2 < 0) { gBird.y = BIRD_SIZE / 2; gBird.v = 0; }
+
+      gPipes.forEach(function (p) {
+        p.x -= PSPEED;
+        const hitX = BIRD_X + BIRD_SIZE / 2 > p.x + 6 && BIRD_X - BIRD_SIZE / 2 < p.x + PIPE_W - 6;
+        const hitY = gBird.y - BIRD_SIZE / 2 + 5 < p.top || gBird.y + BIRD_SIZE / 2 - 5 > p.top + GAP;
+        if (hitX && hitY) dead = true;
+        if (!p.passed && p.x + PIPE_W < BIRD_X) {
+          p.passed = true;
+          gScore++;
+          scoreEl.textContent = gScore;
+          if (gScore > gBest) { gBest = gScore; bestEl.textContent = gBest; }
+        }
+      });
+
+      gPipes = gPipes.filter(function (p) {
+        if (p.x + PIPE_W <= -20) { if (p.el) p.el.remove(); return false; }
+        return true;
+      });
+      const last = gPipes[gPipes.length - 1];
+      if (!last || last.x < GW - SPAWN_GAP) gPipes.push(makePipe(GW + 20));
+
+      drawGame();
+
+      if (dead) {
+        gState = "over";
+        overlayTitle.textContent = "Yah, kena! Skor: " + gScore;
+        overlaySub.textContent = "Ketuk untuk main lagi";
+        overlay.style.display = "flex";
+        gRaf = null;
+        return;
+      }
+      gRaf = requestAnimationFrame(gameStep);
+    }
+
+    function flap() {
+      if (gState !== "playing") {
+        resetGame();
+        gState = "playing";
+        overlay.style.display = "none";
+        if (gRaf) cancelAnimationFrame(gRaf);
+        gRaf = requestAnimationFrame(gameStep);
+      }
+      gBird.v = FLAP;
+    }
+
+    function stopGame() {
+      if (gRaf) cancelAnimationFrame(gRaf);
+      gRaf = null;
+      gState = "ready";
+      overlayTitle.textContent = "Siap terbang?";
+      overlaySub.textContent = "Ketuk untuk mulai";
+      overlay.style.display = "flex";
+      resetGame();
+      drawGame();
+    }
+
+    board.addEventListener("pointerdown", function (e) { e.preventDefault(); flap(); });
+    document.addEventListener("keydown", function (e) {
+      if (currentView === "game" && (e.code === "Space" || e.code === "ArrowUp")) { e.preventDefault(); flap(); }
+    });
+
+    resetGame();
+    drawGame();
+
+    // Initial render so cards are ready
+    renderCards();
+  </script>
+</body>
+</html>
